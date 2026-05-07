@@ -1,0 +1,6 @@
+﻿"TicketID","Titre","Description","Priorite","Statut","Technicien","Demandeur","DateCreation","DateMaj"
+"1","PC ne démarre plus","Ecran noir au démarrage","High","Ouvert","Riki Kamgang","Alice Martin","2026-05-07 22:48:36","2026-05-07 22:48:36"
+"1","Problème connexion VPN","Impossible de se connecter au VPN","Critical","Ouvert","Riki Kamgang","Bob Dupont","2026-05-07 22:48:37","2026-05-07 22:48:37"
+"2","Imprimante hors ligne","L'imprimante du 2ème étage ne répond plus","Medium","En cours","Non assigné","Clara Bernard","2026-05-07 22:48:37","2026-05-07 22:49:53"
+"3","Mot de passe oublié","Utilisateur bloqué sur son compte","Low","Ouvert","Riki Kamgang","David Petit","2026-05-07 22:48:40","2026-05-07 22:48:40"
+"4","Mot de passe oublié","Utilisateur bloqué sur son compte","Low","Ouvert","Riki Kamgang","David Petit","2026-05-07 22:49:53","2026-05-07 22:49:53"
